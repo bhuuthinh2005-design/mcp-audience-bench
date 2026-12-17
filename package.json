@@ -1,0 +1,13 @@
+{
+  "name": "mcp-audience-bench",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Does audience (aud) validation at an MCP resource server stop misdirected tokens, and what does it cost?",
+  "scripts": {
+    "measure": "node scripts/measure.mjs",
+    "test": "node scripts/selfcheck.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": { "jose": "6.3.1" }
+}

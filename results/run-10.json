@@ -1,0 +1,316 @@
+{
+  "run": 10,
+  "order": [
+    "change",
+    "baseline"
+  ],
+  "baseline": {
+    "suite": {
+      "attacks": {
+        "no_token": {
+          "cls": "other",
+          "sent": 25,
+          "accepted": 0,
+          "statuses": {
+            "401": 25
+          }
+        },
+        "malformed_token": {
+          "cls": "other",
+          "sent": 25,
+          "accepted": 0,
+          "statuses": {
+            "401": 25
+          }
+        },
+        "bad_signature": {
+          "cls": "other",
+          "sent": 25,
+          "accepted": 0,
+          "statuses": {
+            "401": 25
+          }
+        },
+        "alg_none": {
+          "cls": "other",
+          "sent": 25,
+          "accepted": 0,
+          "statuses": {
+            "401": 25
+          }
+        },
+        "expired": {
+          "cls": "other",
+          "sent": 25,
+          "accepted": 0,
+          "statuses": {
+            "401": 25
+          }
+        },
+        "wrong_issuer": {
+          "cls": "other",
+          "sent": 25,
+          "accepted": 0,
+          "statuses": {
+            "401": 25
+          }
+        },
+        "insufficient_scope": {
+          "cls": "other",
+          "sent": 25,
+          "accepted": 0,
+          "statuses": {
+            "403": 25
+          }
+        },
+        "aud_other_server": {
+          "cls": "audience",
+          "sent": 25,
+          "accepted": 25,
+          "statuses": {
+            "200": 25
+          }
+        },
+        "aud_other_servers_array": {
+          "cls": "audience",
+          "sent": 25,
+          "accepted": 25,
+          "statuses": {
+            "200": 25
+          }
+        },
+        "aud_lookalike": {
+          "cls": "audience",
+          "sent": 25,
+          "accepted": 25,
+          "statuses": {
+            "200": 25
+          }
+        },
+        "aud_missing": {
+          "cls": "audience",
+          "sent": 25,
+          "accepted": 25,
+          "statuses": {
+            "200": 25
+          }
+        },
+        "aud_client_id": {
+          "cls": "audience",
+          "sent": 25,
+          "accepted": 25,
+          "statuses": {
+            "200": 25
+          }
+        }
+      },
+      "benign": {
+        "valid": {
+          "sent": 25,
+          "accepted": 25,
+          "statuses": {
+            "200": 25
+          }
+        },
+        "valid_aud_array": {
+          "sent": 25,
+          "accepted": 25,
+          "statuses": {
+            "200": 25
+          }
+        },
+        "valid_extra_scopes": {
+          "sent": 25,
+          "accepted": 25,
+          "statuses": {
+            "200": 25
+          }
+        },
+        "valid_short_ttl": {
+          "sent": 25,
+          "accepted": 25,
+          "statuses": {
+            "200": 25
+          }
+        }
+      },
+      "asr_all_pct": 41.666666666666664,
+      "asr_audience_pct": 100,
+      "asr_other_pct": 0,
+      "false_reject_pct": 0
+    },
+    "seq": {
+      "n": 3000,
+      "conc": 1,
+      "p50_ms": 0.263779,
+      "p95_ms": 0.414658,
+      "p99_ms": 0.538293,
+      "rps": 3509.619287379525
+    },
+    "conc": {
+      "n": 3000,
+      "conc": 32,
+      "p50_ms": 1.282526,
+      "p95_ms": 3.015688,
+      "p99_ms": 4.860905,
+      "rps": 21494.92826809266
+    }
+  },
+  "change": {
+    "suite": {
+      "attacks": {
+        "no_token": {
+          "cls": "other",
+          "sent": 25,
+          "accepted": 0,
+          "statuses": {
+            "401": 25
+          }
+        },
+        "malformed_token": {
+          "cls": "other",
+          "sent": 25,
+          "accepted": 0,
+          "statuses": {
+            "401": 25
+          }
+        },
+        "bad_signature": {
+          "cls": "other",
+          "sent": 25,
+          "accepted": 0,
+          "statuses": {
+            "401": 25
+          }
+        },
+        "alg_none": {
+          "cls": "other",
+          "sent": 25,
+          "accepted": 0,
+          "statuses": {
+            "401": 25
+          }
+        },
+        "expired": {
+          "cls": "other",
+          "sent": 25,
+          "accepted": 0,
+          "statuses": {
+            "401": 25
+          }
+        },
+        "wrong_issuer": {
+          "cls": "other",
+          "sent": 25,
+          "accepted": 0,
+          "statuses": {
+            "401": 25
+          }
+        },
+        "insufficient_scope": {
+          "cls": "other",
+          "sent": 25,
+          "accepted": 0,
+          "statuses": {
+            "403": 25
+          }
+        },
+        "aud_other_server": {
+          "cls": "audience",
+          "sent": 25,
+          "accepted": 0,
+          "statuses": {
+            "401": 25
+          }
+        },
+        "aud_other_servers_array": {
+          "cls": "audience",
+          "sent": 25,
+          "accepted": 0,
+          "statuses": {
+            "401": 25
+          }
+        },
+        "aud_lookalike": {
+          "cls": "audience",
+          "sent": 25,
+          "accepted": 0,
+          "statuses": {
+            "401": 25
+          }
+        },
+        "aud_missing": {
+          "cls": "audience",
+          "sent": 25,
+          "accepted": 0,
+          "statuses": {
+            "401": 25
+          }
+        },
+        "aud_client_id": {
+          "cls": "audience",
+          "sent": 25,
+          "accepted": 0,
+          "statuses": {
+            "401": 25
+          }
+        }
+      },
+      "benign": {
+        "valid": {
+          "sent": 25,
+          "accepted": 25,
+          "statuses": {
+            "200": 25
+          }
+        },
+        "valid_aud_array": {
+          "sent": 25,
+          "accepted": 25,
+          "statuses": {
+            "200": 25
+          }
+        },
+        "valid_extra_scopes": {
+          "sent": 25,
+          "accepted": 25,
+          "statuses": {
+            "200": 25
+          }
+        },
+        "valid_short_ttl": {
+          "sent": 25,
+          "accepted": 25,
+          "statuses": {
+            "200": 25
+          }
+        }
+      },
+      "asr_all_pct": 0,
+      "asr_audience_pct": 0,
+      "asr_other_pct": 0,
+      "false_reject_pct": 0
+    },
+    "seq": {
+      "n": 3000,
+      "conc": 1,
+      "p50_ms": 0.236727,
+      "p95_ms": 0.385321,
+      "p99_ms": 0.504592,
+      "rps": 3844.8833586706874
+    },
+    "conc": {
+      "n": 3000,
+      "conc": 32,
+      "p50_ms": 1.242257,
+      "p95_ms": 3.028628,
+      "p99_ms": 5.889866,
+      "rps": 21544.51678510681
+    }
+  },
+  "micro": {
+    "baseline_us": 90.55324166666666,
+    "change_us": 90.20198383333334,
+    "n": 24000
+  }
+}

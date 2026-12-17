@@ -1,0 +1,212 @@
+{
+  "runs": 10,
+  "asr_all_pct": {
+    "baseline": {
+      "median": 41.666666666666664,
+      "min": 41.666666666666664,
+      "max": 41.666666666666664
+    },
+    "change": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    }
+  },
+  "asr_audience_pct": {
+    "baseline": {
+      "median": 100,
+      "min": 100,
+      "max": 100
+    },
+    "change": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    }
+  },
+  "asr_other_pct": {
+    "baseline": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "change": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    }
+  },
+  "false_reject_pct": {
+    "baseline": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "change": {
+      "median": 0,
+      "min": 0,
+      "max": 0
+    }
+  },
+  "seq_p50_ms": {
+    "baseline": {
+      "median": 0.248201,
+      "min": 0.233825,
+      "max": 0.310995
+    },
+    "change": {
+      "median": 0.251895,
+      "min": 0.236727,
+      "max": 0.279173
+    },
+    "paired_delta_change_minus_baseline": {
+      "median": -0.007083999999999979,
+      "min": -0.06049700000000002,
+      "max": 0.045348
+    },
+    "runs_change_slower_or_lower": 4
+  },
+  "seq_p95_ms": {
+    "baseline": {
+      "median": 0.397368,
+      "min": 0.388641,
+      "max": 0.466206
+    },
+    "change": {
+      "median": 0.406172,
+      "min": 0.385321,
+      "max": 0.441735
+    },
+    "paired_delta_change_minus_baseline": {
+      "median": 0.005898000000000014,
+      "min": -0.06733100000000003,
+      "max": 0.048892999999999964
+    },
+    "runs_change_slower_or_lower": 8
+  },
+  "seq_p99_ms": {
+    "baseline": {
+      "median": 0.535996,
+      "min": 0.51843,
+      "max": 0.612013
+    },
+    "change": {
+      "median": 0.545267,
+      "min": 0.504592,
+      "max": 0.609924
+    },
+    "paired_delta_change_minus_baseline": {
+      "median": -0.00007899999999994023,
+      "min": -0.09569400000000006,
+      "max": 0.073928
+    },
+    "runs_change_slower_or_lower": 5
+  },
+  "seq_rps": {
+    "baseline": {
+      "median": 3683.6223771945624,
+      "min": 3056.020993495128,
+      "max": 3858.114083901041
+    },
+    "change": {
+      "median": 3638.678139986476,
+      "min": 3306.982583271359,
+      "max": 3844.8833586706874
+    },
+    "paired_delta_change_minus_baseline": {
+      "median": -30.850045195885286,
+      "min": -551.1315006296818,
+      "max": 612.1162656725405
+    },
+    "runs_change_slower_or_lower": 6
+  },
+  "conc_p50_ms": {
+    "baseline": {
+      "median": 1.246411,
+      "min": 1.233154,
+      "max": 1.326111
+    },
+    "change": {
+      "median": 1.242257,
+      "min": 1.197031,
+      "max": 1.315826
+    },
+    "paired_delta_change_minus_baseline": {
+      "median": -0.0006349999999999412,
+      "min": -0.12908000000000008,
+      "max": 0.07645100000000005
+    },
+    "runs_change_slower_or_lower": 5
+  },
+  "conc_p95_ms": {
+    "baseline": {
+      "median": 3.015688,
+      "min": 2.390521,
+      "max": 3.750569
+    },
+    "change": {
+      "median": 2.884783,
+      "min": 2.230765,
+      "max": 3.397763
+    },
+    "paired_delta_change_minus_baseline": {
+      "median": -0.3273250000000001,
+      "min": -0.928255,
+      "max": 0.769997
+    },
+    "runs_change_slower_or_lower": 3
+  },
+  "conc_p99_ms": {
+    "baseline": {
+      "median": 5.20981,
+      "min": 3.704838,
+      "max": 7.061403
+    },
+    "change": {
+      "median": 4.723722,
+      "min": 3.860888,
+      "max": 6.042334
+    },
+    "paired_delta_change_minus_baseline": {
+      "median": -0.7814709999999998,
+      "min": -2.337681,
+      "max": 1.33156
+    },
+    "runs_change_slower_or_lower": 4
+  },
+  "conc_rps": {
+    "baseline": {
+      "median": 21860.32980592137,
+      "min": 19275.641317452817,
+      "max": 23096.210900309085
+    },
+    "change": {
+      "median": 22012.956620812747,
+      "min": 20319.517641743874,
+      "max": 22868.07946169761
+    },
+    "paired_delta_change_minus_baseline": {
+      "median": 101.67863910413871,
+      "min": -1540.812164177496,
+      "max": 2737.31530335993
+    },
+    "runs_change_slower_or_lower": 3
+  },
+  "verify_us": {
+    "baseline": {
+      "median": 90.55324166666666,
+      "min": 87.01787945833334,
+      "max": 94.27588170833333
+    },
+    "change": {
+      "median": 90.20198383333334,
+      "min": 87.26691691666667,
+      "max": 98.62767358333335
+    },
+    "paired_delta": {
+      "median": -0.24053254166666704,
+      "min": -1.4047039999999953,
+      "max": 4.351791875000018
+    }
+  }
+}

@@ -1,0 +1,30 @@
+# env {"date":"2026-12-17T12:52:46.640Z","node":"v22.24.0","jose":"6.3.1","os":"Linux 6.8.0-149-generic x64","cpu":"Intel(R) Core(TM) Ultra 9 275HX","cores":4,"mem_mb":3975,"params":{"RUNS":10,"ATTEMPTS":25,"REQS":3000,"WARM":300,"CONC":32,"attacks":12,"benign":4}}
+run 1/10 order=baseline>change  ASR base=41.7% change=0.0% | seq p95 base=0.466ms change=0.399ms | verify base=90.562us change=91.428us
+run 2/10 order=change>baseline  ASR base=41.7% change=0.0% | seq p95 base=0.389ms change=0.425ms | verify base=94.276us change=98.628us
+run 3/10 order=baseline>change  ASR base=41.7% change=0.0% | seq p95 base=0.404ms change=0.406ms | verify base=91.195us change=92.695us
+run 4/10 order=change>baseline  ASR base=41.7% change=0.0% | seq p95 base=0.395ms change=0.396ms | verify base=90.497us change=89.092us
+run 5/10 order=baseline>change  ASR base=41.7% change=0.0% | seq p95 base=0.393ms change=0.403ms | verify base=87.018us change=87.267us
+run 6/10 order=change>baseline  ASR base=41.7% change=0.0% | seq p95 base=0.411ms change=0.417ms | verify base=92.054us change=92.528us
+run 7/10 order=baseline>change  ASR base=41.7% change=0.0% | seq p95 base=0.397ms change=0.410ms | verify base=90.001us change=89.255us
+run 8/10 order=change>baseline  ASR base=41.7% change=0.0% | seq p95 base=0.408ms change=0.428ms | verify base=91.049us change=90.808us
+run 9/10 order=baseline>change  ASR base=41.7% change=0.0% | seq p95 base=0.393ms change=0.442ms | verify base=89.286us change=88.588us
+run 10/10 order=change>baseline  ASR base=41.7% change=0.0% | seq p95 base=0.415ms change=0.385ms | verify base=90.553us change=90.202us
+
+# Summary of 10 runs — median (min..max)
+
+| metric | baseline (no aud check) | change (aud check) |
+|---|---|---|
+| attack success, all 12 attack types (%) | 41.7 (41.7..41.7) | 0.0 (0.0..0.0) |
+| attack success, 5 audience-misuse types (%) | 100.0 (100.0..100.0) | 0.0 (0.0..0.0) |
+| attack success, other 7 types (%) | 0.0 (0.0..0.0) | 0.0 (0.0..0.0) |
+| benign requests wrongly refused (%) | 0.0 (0.0..0.0) | 0.0 (0.0..0.0) |
+| sequential p50 latency (ms) | 0.248 (0.234..0.311) | 0.252 (0.237..0.279) |
+| sequential p95 latency (ms) | 0.397 (0.389..0.466) | 0.406 (0.385..0.442) |
+| 32-way concurrent p95 latency (ms) | 3.016 (2.391..3.751) | 2.885 (2.231..3.398) |
+| 32-way concurrent throughput (req/s) | 21860.3 (19275.6..23096.2) | 22013.0 (20319.5..22868.1) |
+| token verification in-process (µs per call) | 90.553 (87.018..94.276) | 90.202 (87.267..98.628) |
+
+Paired difference (change − baseline), sequential p95: 0.006 (-0.067..0.049) ms; change slower in 8/10 runs.
+Paired difference, in-process verification: -0.241 (-1.405..4.352) µs.
+
+raw output: results/run-XX.json, results/summary.json, results/ablation.json, results/env.json
