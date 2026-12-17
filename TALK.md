@@ -1,6 +1,6 @@
 # Recorded talk
 
-**Link (unlisted, anyone with the link can view; ≤ 8 min):** TODO — paste the YouTube/Drive link here after recording.
+**Link (unlisted, anyone with the link can view; ≤ 8 min):** Thinh:https://youtu.be/rzYW99vvYdE
 
 ## Run sheet (≈ 7:30, one part per member; split the numbered blocks among the team)
 

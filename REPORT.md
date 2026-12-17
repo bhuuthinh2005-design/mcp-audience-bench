@@ -1,4 +1,4 @@
-Repository: https://github.com/TODO-account/mcp-audience-bench  (replace with the public URL before turning in)
+Repository: https://github.com/bhuuthinh2005-design/mcp-audience-bench.git
 
 # Does audience validation at an MCP server stop misdirected tokens, and what does it cost?
 
