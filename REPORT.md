@@ -2,7 +2,7 @@ Repository: https://github.com/TODO-account/mcp-audience-bench  (replace with th
 
 # Does audience validation at an MCP server stop misdirected tokens, and what does it cost?
 
-**Team:** 23127121 (add teammates' IDs) · **Topic:** E3 – MCP authorization · **Read/measured:** 2026-12-17
+**Team:** 23127001-23127121 · **Topic:** E3 – MCP authorization · **Read/measured:** 2026-12-17
 
 ## 1. Question
 

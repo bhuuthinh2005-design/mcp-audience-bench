@@ -1,6 +1,6 @@
 # Self-assessment
 
-Team: 23127121 (add teammates). Topic: E3 – MCP authorization. Criterion 4 is scored on the recording; **no recording existed when this was written, so it is claimed as 0** — if you record before turning in, update that row and the total in the file name.
+Team: 23127001-23127121. Topic: E3 – MCP authorization. Criterion 4 is scored on the recording; **no recording existed when this was written, so it is claimed as 0** — if you record before turning in, update that row and the total in the file name.
 
 | # | Criterion | Max | Claimed | Evidence |
 |---|---|---|---|---|
@@ -18,4 +18,4 @@ Team: 23127121 (add teammates). Topic: E3 – MCP authorization. Criterion 4 is 
 * Toy authorization server and own verifier; no real MCP SDK, TLS, JWKS fetching or downstream token passthrough.
 * The attack suite is 12 hand-written cases; no canonicalisation, trailing-slash or `typ: at+jwt` tests.
 * Latency differences are inside the noise of one 4-core VM, so the cost claim is "not measurable here", not "zero".
-* Only one team member's ID was available when this was generated; the other members, the GitHub URL and the Facebook post still need to be filled in.
+* The GitHub URL and the Facebook post still need to be filled in by the team.
